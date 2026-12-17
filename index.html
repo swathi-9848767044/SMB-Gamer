@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME ZONE | Ultimate Gaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">GAME<span>ZONE</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO THE NEXT LEVEL</p>
+
+            <h1>ENTER THE WORLD<br>OF <span>GAMING</span></h1>
+
+            <p class="hero-description">
+                Experience thrilling adventures, explore new worlds
+                and become the ultimate gaming champion.
+            </p>
+
+            <a href="#games" class="primary-btn">PLAY NOW ↗</a>
+        </div>
+
+        <div class="hero-label">
+            <span class="live-dot"></span> GAMING NEVER STOPS
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="games section" id="games">
+        <div class="section-heading">
+            <p class="tagline">CHOOSE YOUR ADVENTURE</p>
+            <h2>POPULAR <span>GAMES</span></h2>
+            <p>Discover games that keep you playing.</p>
+        </div>
+
+        <div class="game-grid">
+
+            <article class="game-card">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700" alt="Esports gaming setup">
+                <div class="game-info">
+                    <span class="game-type">ACTION</span>
+                    <h3>Battle Arena</h3>
+                    <p>Enter the battlefield and test your skills.</p>
+                    <button class="game-btn" data-game="Battle Arena">Explore Game ↗</button>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=700" alt="Gaming controller">
+                <div class="game-info">
+                    <span class="game-type">ADVENTURE</span>
+                    <h3>Cyber World</h3>
+                    <p>Explore an incredible digital universe.</p>
+                    <button class="game-btn" data-game="Cyber World">Explore Game ↗</button>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=700" alt="Gaming console">
+                <div class="game-info">
+                    <span class="game-type">RACING</span>
+                    <h3>Speed Legends</h3>
+                    <p>Race through exciting futuristic tracks.</p>
+                    <button class="game-btn" data-game="Speed Legends">Explore Game ↗</button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="about-content">
+            <p class="tagline">WHO WE ARE</p>
+            <h2>LEVEL UP YOUR <span>EXPERIENCE</span></h2>
+            <p>
+                GAME ZONE is a gaming-themed website built for
+                players who love action, adventure and entertainment.
+                Discover exciting games and stay updated with gaming news.
+            </p>
+            <a href="#contact" class="primary-btn">JOIN OUR COMMUNITY</a>
+        </div>
+        <div class="about-box">
+            <div class="controller">🎮</div>
+            <h3>PLAY. COMPETE. WIN.</h3>
+            <p>Your gaming adventure starts here.</p>
+        </div>
+    </section>
+
+    <!-- Gaming News -->
+    <section class="news section" id="news">
+        <div class="section-heading">
+            <p class="tagline">LATEST UPDATES</p>
+            <h2>GAMING <span>NEWS</span></h2>
+        </div>
+
+        <div class="news-grid">
+            <article class="news-card">
+                <span>GAMING TRENDS</span>
+                <h3>The Future of Online Gaming</h3>
+                <p>Discover how technology is changing the gaming experience.</p>
+            </article>
+
+            <article class="news-card">
+                <span>ESPORTS</span>
+                <h3>Competitive Gaming World</h3>
+                <p>Explore the exciting world of esports competitions.</p>
+            </article>
+
+            <article class="news-card">
+                <span>TECHNOLOGY</span>
+                <h3>Next Generation Gaming</h3>
+                <p>Explore new ideas in gaming technology.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p class="tagline">LET'S CONNECT</p>
+            <h2>CONTACT <span>US</span></h2>
+            <p>Have a question? Send us a message.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="primary-btn">SEND MESSAGE ↗</button>
+            <p id="formMessage" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">GAME<span>ZONE</span></a>
+        <p>© 2026 GAME ZONE. All rights reserved.</p>
+
+        <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://discord.com" target="_blank" rel="noopener">Discord</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
